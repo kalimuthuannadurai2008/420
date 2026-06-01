@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box Model Practice - Card Component</title>
+
+<style>
+    /* Apply box-sizing */
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        padding: 40px;
+    }
+
+    /* Card Component */
+    .card {
+        width: 320px;
+        margin: 30px auto;              /* Margin */
+        padding: 20px;                  /* Padding */
+        border: 3px solid #3498db;      /* Border */
+        background-color: #fff;
+        border-radius: 10px;
+    }
+
+    .card h2 {
+        margin-bottom: 15px;
+        color: #333333;
+    }
+
+    .card p {
+        margin-bottom: 20px;
+        line-height: 1.6;
+        color: #666;
+    }
+
+    .card button {
+        padding: 10px 20px;
+        border: 2px solid #db349b;
+        background-color: #34dbdb;
+        color: rgb(255, 255, 255);
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .card button:hover {
+        background-color: #2980b9;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>swathi tourister</h2>
+    <p>
+        swathi tourister is a leading travel company that offers a wide range of travel services, including flight bookings, hotel reservations, and holiday packages. With a commitment to providing exceptional customer service and unforgettable travel experiences, swathi tourister has become a trusted name in the travel industry. Whether you're planning a relaxing beach getaway or an adventurous mountain trek, swathi tourister has the expertise and resources to make your dream vacation a reality.   
+    </p>
+    <button>Read More</button>
+</div>
+
+</body>
+</html>
